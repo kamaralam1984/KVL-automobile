@@ -1,0 +1,1 @@
+import Link from "next/link";export default function NotFound(){return <div className="panel panel-pad"><h1 className="page-title">Page not found</h1><p className="page-subtitle">This studio route does not exist.</p><Link href="/" className="btn btn-primary mt-5">Return to overview</Link></div>}

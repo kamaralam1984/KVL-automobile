@@ -1,0 +1,1 @@
+export function PageHeading({eyebrow,title,description}:{eyebrow:string;title:string;description:string}){return <div className="mb-7"><div className="eyebrow">{eyebrow}</div><h1 className="page-title">{title}</h1><p className="page-subtitle">{description}</p></div>}
